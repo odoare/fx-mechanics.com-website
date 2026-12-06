@@ -101,6 +101,80 @@
                date, the data-category (releases / videos / music) and the link. -->
           <ul class="news-list">
 
+            <li class="news-item" data-category="releases">
+              <time datetime="2026-11-29">2026-11-29</time>
+              <div class="news-body">
+                <div class="news-head">
+                  <span class="news-tag release">Release</span>
+                  <a class="news-title" href="https://github.com/odoare/Mango/releases/tag/v0.2.1" target="_blank" rel="noopener">Mango v0.2.1</a>
+                </div>
+                <p>
+                  Update to Mango: adds support for the <strong>CLAP</strong> plugin format alongside VST3, AU and
+                  Standalone, and full <a href="fxmenet.html">FxmeNet</a> compatibility so Mango runs on the server
+                  while its editor stays in the DAW (keeping playheads, active blocks, meters, tempo, held MIDI
+                  notes and quantised config recall in sync). Also migrates to JUCE&nbsp;9 and displays the exact
+                  build version in the top bar. See it on the <a href="plugins.html#effects">plugins page</a> or
+                  download from <a href="https://github.com/odoare/Mango/releases/tag/v0.2.1" target="_blank" rel="noopener">GitHub</a>.
+                </p>
+              </div>
+            </li>
+
+            <li class="news-item" data-category="releases">
+              <time datetime="2026-11-28">2026-11-28</time>
+              <div class="news-body">
+                <div class="news-head">
+                  <span class="news-tag release">Release</span>
+                  <a class="news-title" href="https://github.com/odoare/ModalDish/releases/tag/v0.2.0" target="_blank" rel="noopener">ModalDish v0.2.0</a>
+                </div>
+                <p>
+                  Major update to ModalDish. Introduces <strong>ModalDish Instrument</strong>, a dedicated instrument
+                  plugin for MIDI/instrument tracks and hosts that do not route MIDI to effects (with audio input
+                  offered as a sidechain and shared presets). Adds the <strong>CLAP</strong> format alongside VST3,
+                  AU and Standalone, <a href="fxmenet.html">FxmeNet</a> compatibility (requires FxmeNet&nbsp;v0.4.0 or
+                  newer, keeping plate clicks, MIDI learn, meters and hit markers working through the local editor),
+                  migration to JUCE&nbsp;9, and pickup pan symmetry fixes. See it on the
+                  <a href="plugins.html#synths">plugins page</a> or on
+                  <a href="https://github.com/odoare/ModalDish/releases/tag/v0.2.0" target="_blank" rel="noopener">GitHub</a>.
+                </p>
+              </div>
+            </li>
+
+            <li class="news-item" data-category="releases">
+              <time datetime="2026-11-27">2026-11-27</time>
+              <div class="news-body">
+                <div class="news-head">
+                  <span class="news-tag release">Release</span>
+                  <a class="news-title" href="https://github.com/odoare/FxmeNet/releases/tag/v0.4.0" target="_blank" rel="noopener">FxmeNet v0.4.0</a>
+                </div>
+                <p>
+                  Update to FxmeNet (update client and server together): adds <strong>Local</strong> and
+                  <strong>Auto</strong> fallback processing modes so a chain can run locally using installed plugins
+                  and JSFX scripts without the server—or switch seamlessly with a ~50&nbsp;ms crossfade if the server
+                  drops and returns, keeping DAW latency unchanged. Adds per-plugin input and output <strong>channel
+                  count selection</strong> up to 64&nbsp;channels (supporting Ambisonic plugins up to 3rd order and
+                  above), and editor-to-server event forwarding (<code>SLOT_EVENTS</code>) for interactive
+                  FxmeNet-aware plugins such as ModalDish. See the <a href="fxmenet.html">FxmeNet page</a> or
+                  download from <a href="https://github.com/odoare/FxmeNet/releases/tag/v0.4.0" target="_blank" rel="noopener">GitHub</a>.
+                </p>
+              </div>
+            </li>
+
+            <li class="news-item" data-category="releases">
+              <time datetime="2026-11-25">2026-11-25</time>
+              <div class="news-body">
+                <div class="news-head">
+                  <span class="news-tag release">Release</span>
+                  <a class="news-title" href="https://github.com/odoare/FxmeNet/releases/tag/v0.3.0" target="_blank" rel="noopener">FxmeNet v0.3.0</a>
+                </div>
+                <p>
+                  Adds support for hosting <strong>VST3 instruments</strong> on the server and introduces two plugin
+                  versions: <strong>FxmeNet</strong> (effect) and <strong>FxmeNet Instrument</strong>. See the
+                  <a href="fxmenet.html">FxmeNet page</a> or view the
+                  <a href="https://github.com/odoare/FxmeNet/releases/tag/v0.3.0" target="_blank" rel="noopener">release on GitHub</a>.
+                </p>
+              </div>
+            </li>
+
             <li class="news-item" data-category="videos">
               <time datetime="2026-11-22">2026-11-22</time>
               <div class="news-body">

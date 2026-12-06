@@ -153,10 +153,12 @@
                   <span class="card-tag tools" data-filter="tools" role="button" tabindex="0" title="Filter by Tools">Tool</span>
                 </div>
                 <p class="card-text">
-                  FxmeNet lets your DAW run its effect plugins on another computer on the local network.
-                  Insert the FxmeNet plugin in your track (VST3, AU on macOS) and run a chain of effects
-                  on a dedicated server over UDP. Supports VST3 plugins and JSFX scripts. Unlike video-streaming systems, plugin editors open
-                  locally, sending only audio and control data across the network.
+                  FxmeNet lets your DAW run its effect and instrument plugins on another computer on the local network.
+                  Insert <strong>FxmeNet</strong> on an audio track or <strong>FxmeNet Instrument</strong> on an instrument track
+                  (VST3, AU on macOS) and run a chain on a dedicated server over UDP. Supports VST3 effects, VST3 instruments
+                  and JSFX scripts, multi-channel and Ambisonic routing up to 64 channels, plus Local and Auto fallback processing
+                  when the server is offline. Unlike video-streaming systems, plugin editors open locally, sending only audio, MIDI
+                  and control data across the network.
                 </p>
                 <div class="card-links">
                   <a href="fxmenet.html">FxmeNet page</a>
@@ -285,7 +287,12 @@
               </a>
               <div class="card-body">
                 <div class="card-head">
-                  <div class="card-title">ModalDish</div>
+                  <div class="card-title">
+                    ModalDish
+                    <a href="fxmenet.html" title="Compatible with FxmeNet" aria-label="Compatible with FxmeNet">
+                      <img src="img/fxmenet-icon.png" alt="FxmeNet compatible" class="fxmenet-badge-icon" />
+                    </a>
+                  </div>
                   <span class="card-tag synths" data-filter="synths" role="button" tabindex="0" title="Filter by Synths">Synth</span>
                 </div>
                 <p class="card-text">
@@ -293,11 +300,14 @@
                   finite elements. Draw an outline, set a boundary condition on each edge
                   segment, and it computes the plate's eigenmodes and turns them into a bank
                   of resonant filters, nothing sampled, nothing convolved. Play it as an
-                  instrument by striking it with the mouse or MIDI, or feed it audio and use
-                  it as an effect. Two cheap geometric nonlinearities (a dynamic tension that
-                  bends pitch up on a hard hit, and a cubic cascade that carries energy into
-                  shimmer) add character without the cost of solving the full nonlinear
-                  plate equations.
+                  instrument by striking it with the mouse or MIDI (including a dedicated
+                  <strong>ModalDish Instrument</strong> plugin with sidechain audio input),
+                  or feed it audio and use it as an effect. Two cheap geometric nonlinearities
+                  (a dynamic tension that bends pitch up on a hard hit, and a cubic cascade
+                  that carries energy into shimmer) add character without the cost of solving
+                  the full nonlinear plate equations. Fully compatible with
+                  <a href="fxmenet.html">FxmeNet</a> (v0.4.0+), and available as VST3, CLAP,
+                  AU and Standalone for Linux, Windows and macOS.
                 </p>
                 <div class="card-links">
                   <a href="https://github.com/odoare/ModalDish" target="_blank" rel="noopener">Info on github</a>
@@ -341,7 +351,12 @@
               </a>
               <div class="card-body">
                 <div class="card-head">
-                  <div class="card-title">Mango</div>
+                  <div class="card-title">
+                    Mango
+                    <a href="fxmenet.html" title="Compatible with FxmeNet" aria-label="Compatible with FxmeNet">
+                      <img src="img/fxmenet-icon.png" alt="FxmeNet compatible" class="fxmenet-badge-icon" />
+                    </a>
+                  </div>
                   <span class="card-tag effects" data-filter="effects" role="button" tabindex="0" title="Filter by Effects">Effect</span>
                 </div>
                 <p class="card-text">
@@ -349,7 +364,9 @@
                   step-sequenced lanes (gater, grain, delay, distortion, filter, quantizer)
                   where each step can carry its own settings and probabilities. Randomized
                   seeds and per-step duration/curve controls turn static loops into
-                  constantly mutating, glitchy textures.
+                  constantly mutating, glitchy textures. Fully compatible with
+                  <a href="fxmenet.html">FxmeNet</a>, and available as VST3, CLAP, AU and
+                  Standalone for Linux, Windows and macOS.
                 </p>
                 <div class="card-links">
                   <a href="https://github.com/odoare/Mango" target="_blank" rel="noopener">Info on github</a>
